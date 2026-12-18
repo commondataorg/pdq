@@ -19,7 +19,7 @@ vpdq.
     go get github.com/commondataorg/pdq
 
 Package `pdq` is the module root; video hashing is
-`github.com/commondataorg/pdq/vpdq`. Import-only, no main packages. Go 1.27+;
+`github.com/commondataorg/pdq/vpdq`. Import-only, no main packages. Go 1.27.5+;
 the only third-party dependency is golang.org/x/image. vpdq additionally
 requires `ffmpeg` and `ffprobe` on PATH.
 
